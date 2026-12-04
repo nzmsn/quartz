@@ -16,6 +16,20 @@ document.addEventListener("nav", () => {
     if (open !== undefined) details.open = open;
   });
 
+  const onSitemapAction = (event: MouseEvent) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const button = target.closest<HTMLButtonElement>("button[data-sitemap-action]");
+    const root = button?.closest<HTMLElement>("[data-sitemap-root]");
+    if (!button || !root) return;
+    const open = button.dataset.sitemapAction === "open";
+    root.querySelectorAll<HTMLDetailsElement>("details.navbox").forEach((details) => {
+      details.open = open;
+    });
+  };
+  document.addEventListener("click", onSitemapAction);
+  window.addCleanup(() => document.removeEventListener("click", onSitemapAction));
+
   const header = document.querySelector<HTMLElement>(".mobile-site-header");
   if (!header) return;
   const menus = Array.from(header.querySelectorAll<HTMLDetailsElement>(":scope > details"));

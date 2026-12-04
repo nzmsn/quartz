@@ -23,16 +23,29 @@ export default (() => {
     const toc =
       (props.fileData as { toc?: { slug: string; text: string; depth: number }[] }).toc ?? [];
 
+    const controls = (
+      <div class="sitemap-controls" role="group" aria-label="本棚の一括開閉">
+        <button type="button" data-sitemap-action="open">すべて開く</button>
+        <button type="button" data-sitemap-action="close">すべて閉じる</button>
+      </div>
+    );
+
     return (
       <>
-        <div class="sitemap-sidebar sitemap-desktop">{content}</div>
+        <div class="sitemap-sidebar sitemap-desktop" data-sitemap-root>
+          {content && controls}
+          {content}
+        </div>
 
         <nav class="mobile-site-header" aria-label="サイトナビゲーション">
           {content && (
             <details class="sitemap-mobile-menu">
               <summary class="sitemap-menu-button">本棚</summary>
 
-              <div class="sitemap-menu-panel">{content}</div>
+              <div class="sitemap-menu-panel" data-sitemap-root>
+                {controls}
+                {content}
+              </div>
             </details>
           )}
           {toc.length > 0 && (
