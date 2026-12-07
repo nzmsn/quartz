@@ -1,7 +1,7 @@
 
 <details class="navbox"> 
 	<summary class="nav_hdr earth">
-		<a class="earth">🌏地球史</a>
+		<a href="地球史" class="earth">🌏地球史</a>
 	</summary>
 	<div class="nav_subs">
 		<details class="navbox"> 
@@ -130,7 +130,3 @@
 		</details>
 	</div>
 </details>
-
-
-
-
