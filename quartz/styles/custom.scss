@@ -101,6 +101,13 @@ section[data-footnotes] > .footnote-label {
   font-weight: 600;
 }
 
+/* テーブルの幅最小サイズ変更 */
+.table-container>table th,
+.table-container>table td {
+min-width:10px;
+}
+th {padding:.4rem .4rem;}
+
 /* ★ページのヘッダ */
 div.header {
   width: 100%;
