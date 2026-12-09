@@ -222,15 +222,13 @@ div.nav_list a{
 tr.border-top{
     border-top: solid 3px;
 }
-th.title_tate{
+th.title_tate, td.title_tate{
     vertical-align: top;
     writing-mode: vertical-rl;
     border-left: solid 3px;
 }
-td.title_tate{
-    vertical-align: top;
-    writing-mode: vertical-rl;
-    border-left: solid 3px;
+th.title_tate a, td.title_tate a{
+    border: 2px solid;
 }
 
 /* ★地球史 */
