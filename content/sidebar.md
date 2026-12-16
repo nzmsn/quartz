@@ -4,6 +4,7 @@
 	<summary class="nav_hdr universe">
 		<a href="宇宙史" class="universe">🌌宇宙史</a>
 	</summary>
+	ああああ
 </details>
 
 
