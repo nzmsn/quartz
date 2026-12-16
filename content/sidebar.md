@@ -8,6 +8,8 @@
 </details>
 
 
+
+
 <details class="navbox"> 
 	<summary class="nav_hdr earth">
 		<a href="地球史" class="earth">🌏地球史</a>
