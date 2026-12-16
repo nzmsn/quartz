@@ -9,6 +9,10 @@
 			<summary class="nav_sub_hdr earlyuniverse ">
 				<a>最初期の宇宙</a>
 			</summary>
+				<div class="nav_list">
+					<a href="プランク時代" class="planck">プランク時代</a>
+					<a href="大統一時代" class="gut">大統一時代</a>
+				</div>
 		</details>
 		<details class="navbox"> 
 			<summary class="nav_sub_hdr inflation ">
