@@ -4,7 +4,33 @@
 	<summary class="nav_hdr universe">
 		<a href="宇宙史" class="universe">🌌宇宙史</a>
 	</summary>
-	ああああ
+	<div class="nav_subs">
+		<details class="navbox"> 
+			<summary class="nav_sub_hdr earlyuniverse ">
+				<a>最初期の宇宙</a>
+			</summary>
+		</details>
+		<details class="navbox"> 
+			<summary class="nav_sub_hdr inflation ">
+				<a href="インフレーション期" class="inflation">インフレーション期</a>
+			</summary>
+		</details>
+		<details class="navbox"> 
+			<summary class="nav_sub_hdr radiation ">
+				<a href="放射優勢期" class="radiation">放射優勢期</a>
+			</summary>
+		</details>
+		<details class="navbox"> 
+			<summary class="nav_sub_hdr matter ">
+				<a href="物質優勢期" class="matter">物質優勢期</a>
+			</summary>
+		</details>
+		<details class="navbox"> 
+			<summary class="nav_sub_hdr darkenergy ">
+				<a href="ダークエネルギー優勢期" class="darkenergy">ダークエネルギー優勢期</a>
+			</summary>
+		</details>
+	</div>
 </details>
 <br>
 <details class="navbox"> 
