@@ -2,7 +2,7 @@
 
 <details class="navbox"> 
 	<summary class="nav_hdr universe">
-		<a class="universe">🌌宇宙史</a>
+		<a href="宇宙史" class="universe">🌌宇宙史</a>
 	</summary>
 	<div class="nav_subs">
 		<details class="navbox"> 
