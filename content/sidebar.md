@@ -23,11 +23,21 @@
 			<summary class="nav_sub_hdr radiation ">
 				<a href="放射優勢期" class="radiation">放射優勢期</a>
 			</summary>
+				<div class="nav_list">
+					<a href="電弱時代" class="electroweak">電弱時代</a>
+					<a href="粒子時代" class="particla">粒子時代</a>
+					<a href="プラズマ時代" class="plasma">プラズマ時代</a>
+				</div>
 		</details>
 		<details class="navbox"> 
 			<summary class="nav_sub_hdr matter ">
 				<a href="物質優勢期" class="matter">物質優勢期</a>
 			</summary>
+				<div class="nav_list">
+					<a href="プラズマ時代" class="plasma">プラズマ時代</a>
+					<a href="宇宙の暗黒時代" class="darkage">暗黒時代</a>
+					<a href="天体時代" class="star">天体時代</a>
+				</div>
 		</details>
 		<details class="navbox"> 
 			<summary class="nav_sub_hdr darkenergy ">
